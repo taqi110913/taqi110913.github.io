@@ -1,0 +1,22 @@
+---
+layout: normal
+title: Blog
+permalink: /blog/
+---
+{% for post in site.posts %}
+    <article class="card-primary">
+	    <header>
+	       <a href="{{ post.url }}">
+	           <h3>
+	               {{ post.title }}
+	           </h3>
+	       </a>
+        </header>
+        {{ post.excerpt }}
+    	<footer>
+    	    <small>
+    	        {{ post.date | date: "%B %e, %Y" }}
+    	    </small>
+        </footer>
+    </article>
+{% endfor %}

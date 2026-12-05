@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>{{ page.title }}</title>
+        <link rel="stylesheet" href="https://unpkg.com/@digicreon/mucss/dist/mu.azure.css">
+        <link rel="stylesheet" href="https://www.nerdfonts.com/assets/css/webfont.css">
+    </head>
+    <body>
+        <header>
+            <nav class="container">
+                <ul>
+                    <li>
+                        <a href="/"><strong>taqi110913</strong></a>
+                    </li>
+                </ul>
+                <input type="checkbox" id="header-nav" class="navbar-toggle" hidden>
+                <label for="header-nav" class="navbar-burger">&#9776;</label>
+                <ul class="navbar-menu">
+                    <li><a href="/">Profile</a></li>
+                    <li><a href="/blog">Blog</a></li>
+                    <li><a href="/todo">To-do</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main class="container">
+            {{ content }}
+        </main>
+        <footer class="container">
+            <h3>taqi110913</h3>
+            <div class="row">
+                <div class="col-4">
+                    <small>
+                        <i class="nf nf-md-email"></i>
+                        <a href="mailto:taqi110913@proton.me">taqi110913@proton.me</a>
+                    </small>
+                </div>
+                <div class="col-4">
+                    <small>
+                        <i class="nf nf-dev-github"></i>
+                        <a href="https://github.com/taqi110913">taqi110913</a>
+                    </small>
+                </div>
+                <div class="col-4">
+                    <small>
+                        taqi110913.github.io: profile page, blog and so much more
+                    </small>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
